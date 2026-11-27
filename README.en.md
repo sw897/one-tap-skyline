@@ -68,7 +68,7 @@ These shared-city and QR-reset rules apply to the full event deployment. The Pag
 
 ## Run your own event
 
-The game supports **Docker self-hosting** for your own QR-code participation page and city display. It uses **TypeScript, Three.js (WebGL), Node.js and SQLite**. Follow the [deployment guide](docs/deployment.md) to set up an event, or the [local practice instructions](CONTRIBUTING.md#local-practice) to try simulated play on your computer.
+The game supports **Docker self-hosting** for your own QR-code participation page and city display. It uses **TypeScript, Three.js (WebGL), Node.js and SQLite**. Follow the [deployment guide](docs/deployment.md) to set up an event, or the [local practice instructions](CONTRIBUTING.md#local-practice) to try simulated play on your computer. For code boundaries, the layered test matrix and the six-stage Agentic Coding walkthrough, see [docs/architecture.md](docs/architecture.md), [docs/testing-and-verification.md](docs/testing-and-verification.md) and [docs/agentic-coding-walkthrough.md](docs/agentic-coding-walkthrough.md).
 
 ## Feedback and deployment support
 

@@ -70,7 +70,7 @@ GitHub Pages 试玩无需登录，只有本页内存中的模拟数据，不联�
 
 ## 在自己的活动中使用
 
-支持 **Docker 自托管**，可将手机扫码入口和城市大屏部署在自己的活动环境中。游戏使用 **TypeScript、Three.js（WebGL）、Node.js 和 SQLite**。搭建活动环境可查看[部署说明](docs/deployment.md)；想先在电脑上体验模拟玩法，可查看[本地运行说明](CONTRIBUTING.md#local-practice)。
+支持 **Docker 自托管**，可将手机扫码入口和城市大屏部署在自己的活动环境中。游戏使用 **TypeScript、Three.js（WebGL）、Node.js 和 SQLite**。搭建活动环境可查看[部署说明](docs/deployment.md)；想先在电脑上体验模拟玩法，可查看[本地运行说明](CONTRIBUTING.md#local-practice)；了解代码分层、测试矩阵与 Agentic Coding 工程复盘，可查看[工程架构与规格地图](docs/architecture.md)、[测试矩阵与分层验收指南](docs/testing-and-verification.md)和[六阶段工程复盘指南](docs/agentic-coding-walkthrough.md)。
 
 ## 反馈与部署服务
 
